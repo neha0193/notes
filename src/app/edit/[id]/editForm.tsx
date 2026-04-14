@@ -68,6 +68,13 @@ export default function EditNote({ data, id }: { data: any; id: string }) {
                 >
                   Save
                 </button>
+                <button
+                  type="reset"
+                  className="bg-black text-white px-5 py-2 rounded hover:bg-gray-800 transition"
+                  onClick={()=>redirect(`/user`)}
+                >
+                  Cancel
+                </button>
               </div>
             </form>
           </div>

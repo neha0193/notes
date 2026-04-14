@@ -29,7 +29,7 @@ export default function DeleteNote({ data }: { data: string }) {
     <button
       onClick={handleDelete}
       disabled={isPending}
-      className="text-red-500 hover:underline"
+      className="text-red-600 hover:underline text-sm font-semibold"
     >
       {isPending ? "Deleting..." : "Delete"}
     </button>

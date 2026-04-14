@@ -84,7 +84,7 @@ export default async function UserPage() {
                   <div className="flex items-center justify-between">
                     <Link
                       href={`/${note.id}`}
-                      className="font-medium text-gray-900 hover:underline"
+                      className="font-semibold text-gray-900 hover:underline"
                     >
                       {note.title}
                     </Link>
@@ -92,7 +92,7 @@ export default async function UserPage() {
                     <div className="flex items-center gap-4 ml-4">
                       <Link
                         href={`/edit/${note.id}`}
-                        className="text-blue-500 hover:underline text-sm"
+                        className="text-blue-500 hover:underline text-sm font-semibold"
                       >
                         Edit
                       </Link>
