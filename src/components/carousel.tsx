@@ -43,14 +43,14 @@ export default function Carousel({ items }: Props) {
       {/* Buttons */}
       <button
         onClick={prev}
-        className="absolute left-2 top-1/2 -translate-y-1/2 bg-white/70 px-3 py-1 rounded-full"
+        className="absolute left-2 top-1/2 -translate-y-1/2 bg-white/70 px-3 py-1 rounded-full font-semibold"
       >
         {`<`}
       </button>
 
       <button
         onClick={next}
-        className="absolute right-2 top-1/2 -translate-y-1/2 bg-white/70 px-3 py-1 rounded-full"
+        className="absolute right-2 top-1/2 -translate-y-1/2 bg-white/70 px-3 py-1 rounded-full font-semibold"
       >
        {`>`}
       </button>
